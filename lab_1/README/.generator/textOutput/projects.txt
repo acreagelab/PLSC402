@@ -1,1 +1,0 @@
-Directory to save your QGIS project. `.qgz` formatted files should be the only type saved here.

@@ -1,1 +1,0 @@
-Intermediary files created during the completion of this lab. Keeps raw files in tact and stores the modified versions only.
