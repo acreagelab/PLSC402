@@ -11,7 +11,7 @@
 
 Lab assignments required for the completion of the PLSC 402 course. **Setup:**  
 
-1. Download this repository through clicking `Code` and `Download ZIP` 
+1. Download this repository through clicking `<> Code` and `Download ZIP` 
 2. Unzip the downloaded file to the location on your PC you will work from through the semester
 
 ## Semester Outlook
